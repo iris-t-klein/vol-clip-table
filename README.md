@@ -1,0 +1,1 @@
+Reads Docker volume names from clipboard stdin, inspects mountpoints, and outputs a Markdown backup table while exiting cleanly on SIGPIPE.
